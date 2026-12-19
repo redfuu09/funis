@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "funis:celestial_hopper"
+    },
+    "title": {
+      "translate": "advancement.funis.celestial"
+    },
+    "description": {
+      "translate": "advancement.funis.celestial.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "funis:celestial_hopper"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "funis:netherite"
+}

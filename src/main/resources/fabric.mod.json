@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "funis",
+  "version": "1.0.1",
+  "name": "Funis",
+  "description": "Funis em tiers: ouro, diamante, netherite e celeste, cada vez mais rapidos.",
+  "authors": [
+    "redfu"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.redfu.funis.FunisMod"
+    ],
+    "client": [
+      "com.redfu.funis.client.FunisClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.168.0+26.3"
+  }
+}

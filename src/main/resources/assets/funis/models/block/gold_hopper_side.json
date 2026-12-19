@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/hopper_side",
+  "textures": {
+    "particle": "funis:block/gold_hopper",
+    "top": "funis:block/gold_hopper",
+    "side": "funis:block/gold_hopper",
+    "inside": "funis:block/gold_hopper"
+  }
+}

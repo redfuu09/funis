@@ -1,0 +1,19 @@
+{
+  "itemGroup.funis": "Hoppers",
+  "block.funis.gold_hopper": "Gold Hopper",
+  "item.funis.gold_hopper": "Gold Hopper",
+  "block.funis.diamond_hopper": "Diamond Hopper",
+  "item.funis.diamond_hopper": "Diamond Hopper",
+  "block.funis.netherite_hopper": "Netherite Hopper",
+  "item.funis.netherite_hopper": "Netherite Hopper",
+  "block.funis.celestial_hopper": "Celestial Hopper",
+  "item.funis.celestial_hopper": "Celestial Hopper",
+  "advancement.funis.root": "Flowing faster",
+  "advancement.funis.root.desc": "Craft a Gold Hopper",
+  "advancement.funis.diamond": "Shiny flow",
+  "advancement.funis.diamond.desc": "Craft a Diamond Hopper",
+  "advancement.funis.netherite": "No bottleneck",
+  "advancement.funis.netherite.desc": "Craft a Netherite Hopper",
+  "advancement.funis.celestial": "Light speed",
+  "advancement.funis.celestial.desc": "Craft the Celestial Hopper: a stack per tick"
+}

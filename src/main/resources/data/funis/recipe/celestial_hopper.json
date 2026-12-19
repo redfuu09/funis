@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SES",
+    "NHN",
+    "SSS"
+  ],
+  "key": {
+    "S": "minecraft:nether_star",
+    "E": "minecraft:elytra",
+    "N": "minecraft:netherite_block",
+    "H": "funis:netherite_hopper"
+  },
+  "result": {
+    "id": "funis:celestial_hopper"
+  }
+}

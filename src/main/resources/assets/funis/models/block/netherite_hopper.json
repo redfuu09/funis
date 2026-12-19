@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/hopper",
+  "textures": {
+    "particle": "funis:block/netherite_hopper",
+    "top": "funis:block/netherite_hopper",
+    "side": "funis:block/netherite_hopper",
+    "inside": "funis:block/netherite_hopper"
+  }
+}

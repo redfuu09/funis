@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "enabled=true,facing=down": {
+      "model": "funis:block/gold_hopper"
+    },
+    "enabled=false,facing=down": {
+      "model": "funis:block/gold_hopper"
+    },
+    "enabled=true,facing=east": {
+      "model": "funis:block/gold_hopper_side",
+      "y": 90
+    },
+    "enabled=false,facing=east": {
+      "model": "funis:block/gold_hopper_side",
+      "y": 90
+    },
+    "enabled=true,facing=north": {
+      "model": "funis:block/gold_hopper_side"
+    },
+    "enabled=false,facing=north": {
+      "model": "funis:block/gold_hopper_side"
+    },
+    "enabled=true,facing=south": {
+      "model": "funis:block/gold_hopper_side",
+      "y": 180
+    },
+    "enabled=false,facing=south": {
+      "model": "funis:block/gold_hopper_side",
+      "y": 180
+    },
+    "enabled=true,facing=west": {
+      "model": "funis:block/gold_hopper_side",
+      "y": 270
+    },
+    "enabled=false,facing=west": {
+      "model": "funis:block/gold_hopper_side",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GHG",
+    " G "
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "H": "minecraft:hopper"
+  },
+  "result": {
+    "id": "funis:gold_hopper"
+  }
+}

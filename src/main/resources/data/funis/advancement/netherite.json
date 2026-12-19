@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "funis:netherite_hopper"
+    },
+    "title": {
+      "translate": "advancement.funis.netherite"
+    },
+    "description": {
+      "translate": "advancement.funis.netherite.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "funis:netherite_hopper"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "funis:diamond"
+}

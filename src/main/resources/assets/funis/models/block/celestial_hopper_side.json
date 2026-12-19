@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/hopper_side",
+  "textures": {
+    "particle": "funis:block/celestial_hopper",
+    "top": "funis:block/celestial_hopper",
+    "side": "funis:block/celestial_hopper",
+    "inside": "funis:block/celestial_hopper"
+  }
+}

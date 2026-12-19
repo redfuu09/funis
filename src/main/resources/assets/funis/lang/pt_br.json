@@ -1,0 +1,19 @@
+{
+  "itemGroup.funis": "Funis",
+  "block.funis.gold_hopper": "Funil de Ouro",
+  "item.funis.gold_hopper": "Funil de Ouro",
+  "block.funis.diamond_hopper": "Funil de Diamante",
+  "item.funis.diamond_hopper": "Funil de Diamante",
+  "block.funis.netherite_hopper": "Funil de Netherite",
+  "item.funis.netherite_hopper": "Funil de Netherite",
+  "block.funis.celestial_hopper": "Funil Celeste",
+  "item.funis.celestial_hopper": "Funil Celeste",
+  "advancement.funis.root": "Correndo mais",
+  "advancement.funis.root.desc": "Craft um Funil de Ouro",
+  "advancement.funis.diamond": "Fluxo brilhante",
+  "advancement.funis.diamond.desc": "Craft um Funil de Diamante",
+  "advancement.funis.netherite": "Sem gargalo",
+  "advancement.funis.netherite.desc": "Craft um Funil de Netherite",
+  "advancement.funis.celestial": "Velocidade da luz",
+  "advancement.funis.celestial.desc": "Craft o Funil Celeste: um stack por tick"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/hopper",
+  "textures": {
+    "particle": "funis:block/diamond_hopper",
+    "top": "funis:block/diamond_hopper",
+    "side": "funis:block/diamond_hopper",
+    "inside": "funis:block/diamond_hopper"
+  }
+}

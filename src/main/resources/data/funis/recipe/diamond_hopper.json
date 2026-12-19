@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DDD",
+    "DHD",
+    " D "
+  ],
+  "key": {
+    "D": "minecraft:diamond_block",
+    "H": "funis:gold_hopper"
+  },
+  "result": {
+    "id": "funis:diamond_hopper"
+  }
+}

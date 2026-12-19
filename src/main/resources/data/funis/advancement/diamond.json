@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "funis:diamond_hopper"
+    },
+    "title": {
+      "translate": "advancement.funis.diamond"
+    },
+    "description": {
+      "translate": "advancement.funis.diamond.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "funis:diamond_hopper"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "funis:root"
+}

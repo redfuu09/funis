@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NHN",
+    " B "
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "H": "funis:diamond_hopper",
+    "B": "minecraft:beacon"
+  },
+  "result": {
+    "id": "funis:netherite_hopper"
+  }
+}

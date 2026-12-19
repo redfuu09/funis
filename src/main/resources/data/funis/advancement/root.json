@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "funis:gold_hopper"
+    },
+    "title": {
+      "translate": "advancement.funis.root"
+    },
+    "description": {
+      "translate": "advancement.funis.root.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "minecraft:block/stone"
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "funis:gold_hopper"
+          }
+        ]
+      }
+    }
+  }
+}
